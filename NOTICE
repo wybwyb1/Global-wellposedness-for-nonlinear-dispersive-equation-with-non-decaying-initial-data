@@ -1,0 +1,35 @@
+This repository is licensed under the Apache License, Version 2.0
+(see LICENSE), except for the file identified below, which carries its
+own upstream attribution.
+
+------------------------------------------------------------------------
+Pontryagin/Duality.lean
+------------------------------------------------------------------------
+`Pontryagin/Duality.lean` is a small local adapter written for this
+project against the API of the Pontryagin duality development
+
+    https://github.com/shosonoda/pontryagin
+
+distributed under the Apache License, Version 2.0.
+
+The upstream sources are not vendored here.  The adapter provides the
+definitions `PontryaginDual.eval` and `PontryaginDual.eval_apply`, and
+declares the statement `PontryaginDual.eval_injective` (continuous
+characters separate points of a compact abelian topological group,
+i.e. the injectivity half of Pontryagin duality / Gelfand--Raikov) as
+an explicit, named axiom.  The upstream project is not compiled by this
+repository; the axiom is recorded in AXIOMS.md.
+
+Copyright notice for the upstream project:
+    Copyright the shosonoda/pontryagin contributors
+    Licensed under the Apache License, Version 2.0.
+
+------------------------------------------------------------------------
+Third-party build dependencies
+------------------------------------------------------------------------
+This project builds against Mathlib4 (https://github.com/leanprover-community/mathlib4),
+which is distributed under the Apache License, Version 2.0, and requires
+the Lean 4 theorem prover (https://github.com/leanprover/lean4),
+distributed under the Apache License, Version 2.0.  These dependencies
+are fetched by Lake according to `lake-manifest.json`; they are not
+redistributed in this repository.
